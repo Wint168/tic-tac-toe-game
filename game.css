@@ -1,0 +1,86 @@
+body {
+  background-image: url('new\ background.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  image-rendering: pixelated;
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center;     /* vertically center */
+  height: 100vh;           /* full viewport height */
+  margin: 0;
+}
+@font-face {
+    font-family: 'Press Start 2P';
+    src: url('PressStart2P-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+.title{
+    font-family: 'Press Start 2P';
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-shadow: 3px 3px 0px black; /* subtle pixel shadow */
+    
+}
+.turn{
+    font-family: 'Press Start 2P';
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px 0px black; /* subtle pixel shadow */
+
+}
+.result{
+    font-family: 'Press Start 2P';
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px 0px black; /* subtle pixel shadow */
+
+}
+.board {
+  display: grid;
+  height: 500px;
+  width: 500px;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  
+  gap: 2px;
+  padding: 2px;
+  background-color: black;
+
+  image-rendering: pixelated; /* Makes everything crisp and pixelated */
+}
+
+.cell {
+  width: 160px;
+  height: 160px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Press Start 2P';
+  font-size: 3rem;
+  cursor: pointer;
+
+  background: #fff;
+
+  /* fake pixel edges */
+  border: 1px solid black;
+  box-shadow: inset -4px -4px #999, inset 4px 4px #ccc;
+}
+.nes-btn {
+  position: absolute;   /* take it out of normal flow */
+  top: 20px;            /* push down a little */
+  left: 20px;           /* push right a little */
+
+}
+.token-x {
+  color: red;
+  font-weight: bold;
+}
+
+.token-o {
+  color: black;
+  font-weight: bold;
+}
